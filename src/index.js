@@ -18,11 +18,10 @@ async function main() {
     (await Order.collection.findOne({ _id: seeded._id })).customerAddress,
   );
 
-  const risky = await loadOrderRisky(seeded.id);
-  printRisky(risky);
-
-  const fixed = await loadOrderForApi(seeded.id);
-  printFixed(fixed);
+  // `npm start` runs both paths; `npm run risky` / `npm run fixed` run one.
+  const only = process.argv[2];
+  if (only !== "fixed") printRisky(await loadOrderRisky(seeded.id));
+  if (only !== "risky") printFixed(await loadOrderForApi(seeded.id));
 
   await mongoose.disconnect();
   await mongod.stop();

@@ -1,5 +1,5 @@
 import mongoose from "mongoose";
-import { decryptField, encryptField } from "./crypto.js";
+import { decryptField, encryptField } from "../crypto.js";
 
 const orderSchema = new mongoose.Schema(
   {

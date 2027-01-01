@@ -6,8 +6,8 @@
   "type": "module",
   "scripts": {
     "start": "node src/index.js",
-    "risky": "node src/risky.js",
-    "fixed": "node src/fixed.js"
+    "risky": "node src/index.js risky",
+    "fixed": "node src/index.js fixed"
   },
   "engines": {
     "node": ">=18"
