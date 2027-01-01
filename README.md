@@ -4,7 +4,7 @@ Throwaway reproduction for the Engineering Breakdowns episode:
 
 **Why `.lean()` queries can leak encrypted data in MongoDB — and how to fix it.**
 
-This is **not** Magicine Pharma production code. It is a minimal teaching demo.
+This is a minimal teaching demo. All data in it is made up.
 
 ## What it shows
 
